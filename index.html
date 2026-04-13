@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trading Mania — Real Prop Firm Reviews by a Funded Trader</title>
+<meta name="description" content="Honest prop firm reviews from a real funded trader with $50,000+ in payouts. Compare 55+ futures, forex and crypto prop firms. Free AI trading journal included.">
+<meta name="keywords" content="prop firm reviews 2026, best prop firms, funded trader, alpha futures review, futures prop firm, free trading journal, prop firm comparison">
+<meta property="og:title" content="Trading Mania — Real Prop Firm Reviews">
+<meta property="og:description" content="$50,000+ in real payouts. Honest reviews of 55+ prop firms. Free AI trading journal.">
+<meta property="og:url" content="https://tradingmaniaprop.com">
+<link rel="canonical" href="https://tradingmaniaprop.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:    #07080f;
+  --bg2:   #0d0e1c;
+  --bg3:   #13152a;
+  --bg4:   #1a1c35;
+  --gold:  #f5a623;
+  --gold2: #d48a10;
+  --green: #00d4a0;
+  --blue:  #4a9eff;
+  --muted: #5a6478;
+  --text:  #e8eaf0;
+  --bdr:   rgba(255,255,255,0.07);
+  --bdr2:  rgba(245,166,35,0.25);
+  --fh: 'Bebas Neue', sans-serif;
+  --fm: 'DM Sans', sans-serif;
+  --fc: 'JetBrains Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--fm);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── BG FX ── */
+.bg-orbs {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
+}
+.orb {
+  position: absolute; border-radius: 50%; filter: blur(90px); opacity: 0.08;
+  animation: drift 18s ease-in-out infinite;
+}
+.orb1 { width: 500px; height: 500px; background: var(--gold); top: -150px; right: -150px; animation-delay: 0s; }
+.orb2 { width: 350px; height: 350px; background: var(--blue); bottom: 10%; left: -100px; animation-delay: -6s; }
+.orb3 { width: 250px; height: 250px; background: var(--green); top: 40%; left: 50%; animation-delay: -12s; }
+@keyframes drift {
+  0%,100% { transform: translate(0,0) scale(1); }
+  33% { transform: translate(-30px,25px) scale(1.06); }
+  66% { transform: translate(20px,-20px) scale(0.94); }
+}
+
+/* ── NAVBAR ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(7,8,15,0.85); backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--bdr);
+  padding: 0 24px;
+  height: 58px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo {
+  font-family: var(--fh); font-size: 22px; color: var(--gold);
+  letter-spacing: 3px; text-decoration: none; line-height: 1;
+  display: flex; align-items: center; gap: 8px;
+}
+.nav-logo-icon {
+  width: 28px; height: 28px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 6px; list-style: none;
+}
+.nav-links a {
+  color: var(--muted); text-decoration: none;
+  font-size: 11px; letter-spacing: 1px; font-weight: 500;
+  padding: 6px 10px; border-radius: 6px;
+  transition: all .2s;
+  font-family: var(--fm);
+}
+.nav-links a:hover { color: var(--gold); background: rgba(245,166,35,0.07); }
+.nav-links a.hot { color: var(--gold); }
+.nav-cta {
+  background: var(--gold); color: #07080f !important;
+  font-weight: 700 !important; border-radius: 20px;
+  padding: 7px 16px !important; font-size: 10px !important;
+  letter-spacing: 1.5px !important;
+}
+.nav-cta:hover { background: var(--gold2) !important; color: #07080f !important; }
+.nav-yt {
+  display: flex; align-items: center; gap: 5px;
+}
+.hamburger {
+  display: none; flex-direction: column; gap: 4px; cursor: pointer; padding: 4px;
+}
+.hamburger span { width: 22px; height: 2px; background: var(--muted); border-radius: 2px; transition: all .3s; }
+.mobile-menu {
+  display: none; position: fixed; top: 58px; left: 0; right: 0;
+  background: rgba(13,14,28,0.98); backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--bdr); z-index: 99;
+  padding: 16px 24px; flex-direction: column; gap: 4px;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  color: var(--muted); text-decoration: none; font-size: 13px;
+  padding: 10px 0; border-bottom: 1px solid var(--bdr);
+  letter-spacing: 1px;
+}
+.mobile-menu a:last-child { border: none; color: var(--gold); font-weight: 700; }
+
+/* ── HERO ── */
+.hero {
+  position: relative; z-index: 1;
+  min-height: 100vh;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 100px 24px 60px;
+  max-width: 1100px; margin: 0 auto;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(245,166,35,0.08); border: 1px solid var(--bdr2);
+  border-radius: 100px; padding: 5px 14px;
+  font-family: var(--fc); font-size: 9px; letter-spacing: 2px; color: var(--gold);
+  margin-bottom: 28px; width: fit-content;
+  animation: fadeUp .6s ease both;
+}
+.hero-eyebrow .dot { width: 6px; height: 6px; background: var(--green); border-radius: 50%; animation: pulse 2s ease infinite; }
+@keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.7)} }
+.hero h1 {
+  font-family: var(--fh); font-size: clamp(48px, 9vw, 100px);
+  line-height: .95; letter-spacing: 2px; color: #fff;
+  margin-bottom: 24px;
+  animation: fadeUp .6s ease .1s both;
+}
+.hero h1 span { color: var(--gold); }
+.hero-sub {
+  font-size: 16px; color: var(--muted); max-width: 520px;
+  line-height: 1.7; margin-bottom: 36px;
+  animation: fadeUp .6s ease .2s both;
+}
+.hero-btns {
+  display: flex; gap: 12px; flex-wrap: wrap;
+  animation: fadeUp .6s ease .3s both;
+}
+.btn-primary {
+  background: var(--gold); color: #07080f;
+  font-weight: 700; font-family: var(--fc); font-size: 11px;
+  letter-spacing: 2px; padding: 14px 28px; border-radius: 8px;
+  text-decoration: none; transition: all .2s; border: none; cursor: pointer;
+}
+.btn-primary:hover { background: var(--gold2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(245,166,35,.3); }
+.btn-ghost {
+  background: transparent; color: var(--text);
+  font-weight: 500; font-family: var(--fc); font-size: 11px;
+  letter-spacing: 2px; padding: 14px 28px; border-radius: 8px;
+  text-decoration: none; transition: all .2s;
+  border: 1px solid var(--bdr);
+}
+.btn-ghost:hover { border-color: var(--bdr2); color: var(--gold); }
+@keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+
+/* ── STATS BAR ── */
+.stats-bar {
+  position: relative; z-index: 1;
+  background: var(--bg2); border-top: 1px solid var(--bdr); border-bottom: 1px solid var(--bdr);
+  padding: 20px 24px;
+}
+.stats-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: repeat(4,1fr); gap: 0;
+}
+.stat-item {
+  text-align: center; padding: 8px 16px;
+  border-right: 1px solid var(--bdr);
+}
+.stat-item:last-child { border-right: none; }
+.stat-val {
+  font-family: var(--fh); font-size: 32px; color: var(--gold);
+  letter-spacing: 2px; line-height: 1;
+}
+.stat-lbl {
+  font-family: var(--fc); font-size: 8px; letter-spacing: 2px;
+  color: var(--muted); margin-top: 4px;
+}
+
+/* ── SECTION ── */
+.section {
+  position: relative; z-index: 1;
+  padding: 80px 24px;
+  max-width: 1100px; margin: 0 auto;
+}
+.section-tag {
+  font-family: var(--fc); font-size: 9px; letter-spacing: 3px;
+  color: var(--gold); margin-bottom: 12px; text-transform: uppercase;
+}
+.section-title {
+  font-family: var(--fh); font-size: clamp(32px, 5vw, 56px);
+  letter-spacing: 2px; color: #fff; line-height: 1.05; margin-bottom: 16px;
+}
+.section-sub {
+  font-size: 15px; color: var(--muted); max-width: 500px; line-height: 1.7;
+}
+
+/* ── TOP FIRMS ── */
+.firms-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 40px;
+}
+@media(max-width:900px){.firms-grid{grid-template-columns:repeat(2,1fr)}}
+.firm-card {
+  background: var(--bg2); border: 1px solid var(--bdr); border-radius: 14px;
+  padding: 24px; transition: all .3s; position: relative; overflow: hidden;
+  text-decoration: none; color: inherit; display: block;
+}
+.firm-card::before {
+  content: ''; position: absolute; inset: 0; opacity: 0; transition: opacity .3s;
+  background: linear-gradient(135deg, rgba(245,166,35,.06), transparent);
+}
+.firm-card:hover { border-color: var(--bdr2); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.4); }
+.firm-card:hover::before { opacity: 1; }
+.firm-badge {
+  position: absolute; top: 16px; right: 16px;
+  font-family: var(--fc); font-size: 7px; letter-spacing: 1.5px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: #07080f; font-weight: 700; padding: 3px 8px; border-radius: 4px;
+}
+.firm-emoji { font-size: 28px; margin-bottom: 12px; display: block; }
+.firm-name {
+  font-family: var(--fh); font-size: 20px; letter-spacing: 2px; color: #fff; margin-bottom: 4px;
+}
+.firm-country { font-size: 10px; color: var(--muted); letter-spacing: 1px; margin-bottom: 12px; }
+.firm-stats { display: flex; gap: 16px; margin-bottom: 16px; }
+.firm-stat { text-align: center; }
+.firm-stat-val { font-family: var(--fh); font-size: 20px; color: var(--green); }
+.firm-stat-lbl { font-size: 8px; color: var(--muted); letter-spacing: 1px; font-family: var(--fc); }
+.firm-disc {
+  background: rgba(0,212,160,.08); border: 1px solid rgba(0,212,160,.2);
+  border-radius: 6px; padding: 6px 10px;
+  font-family: var(--fc); font-size: 8px; letter-spacing: 1px; color: var(--green);
+  margin-bottom: 14px; cursor: pointer;
+  transition: all .2s;
+}
+.firm-disc:hover { background: rgba(0,212,160,.15); }
+.firm-cta {
+  display: block; text-align: center;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  color: #07080f; font-weight: 700; font-family: var(--fc);
+  font-size: 9px; letter-spacing: 2px; padding: 10px;
+  border-radius: 8px; text-decoration: none; transition: all .2s;
+}
+.firm-cta:hover { opacity: .9; transform: translateY(-1px); }
+
+/* ── FEATURES ── */
+.features-grid {
+  display: grid; grid-template-columns: repeat(2,1fr); gap: 16px; margin-top: 40px;
+}
+.feat-card {
+  background: var(--bg2); border: 1px solid var(--bdr); border-radius: 14px;
+  padding: 28px; transition: all .3s; text-decoration: none; color: inherit; display: block;
+}
+.feat-card:hover { border-color: var(--bdr2); background: var(--bg3); }
+.feat-icon {
+  width: 44px; height: 44px; border-radius: 10px;
+  background: rgba(245,166,35,.1); border: 1px solid var(--bdr2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 20px; margin-bottom: 16px;
+}
+.feat-title {
+  font-family: var(--fh); font-size: 20px; letter-spacing: 2px; color: #fff; margin-bottom: 8px;
+}
+.feat-desc { font-size: 13px; color: var(--muted); line-height: 1.7; margin-bottom: 14px; }
+.feat-link {
+  font-family: var(--fc); font-size: 9px; letter-spacing: 2px; color: var(--gold);
+  display: flex; align-items: center; gap: 6px;
+}
+.feat-link::after { content: '→'; }
+
+/* ── JOURNAL CTA ── */
+.journal-section {
+  position: relative; z-index: 1;
+  background: var(--bg2); border-top: 1px solid var(--bdr); border-bottom: 1px solid var(--bdr);
+  padding: 80px 24px;
+}
+.journal-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+}
+.journal-form {
+  background: var(--bg3); border: 1px solid var(--bdr); border-radius: 14px; padding: 32px;
+}
+.journal-form h3 {
+  font-family: var(--fh); font-size: 24px; letter-spacing: 2px; margin-bottom: 8px; color: #fff;
+}
+.journal-form p { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+.form-row { display: flex; gap: 8px; }
+.form-input {
+  flex: 1; background: var(--bg); border: 1px solid var(--bdr); border-radius: 8px;
+  padding: 12px 16px; color: var(--text); font-family: var(--fm); font-size: 13px;
+  outline: none; transition: border .2s;
+}
+.form-input:focus { border-color: var(--bdr2); }
+.form-input::placeholder { color: var(--muted); }
+.form-btn {
+  background: var(--gold); color: #07080f; border: none; border-radius: 8px;
+  padding: 12px 20px; font-weight: 700; font-family: var(--fc); font-size: 10px;
+  letter-spacing: 1.5px; cursor: pointer; transition: all .2s; white-space: nowrap;
+}
+.form-btn:hover { background: var(--gold2); }
+.form-note { font-size: 10px; color: var(--muted); margin-top: 10px; }
+.journal-features { list-style: none; margin-top: 20px; }
+.journal-features li {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; color: var(--muted); padding: 6px 0;
+  border-bottom: 1px solid var(--bdr);
+}
+.journal-features li:last-child { border: none; }
+.journal-features li::before { content: '✦'; color: var(--gold); font-size: 10px; }
+
+/* ── YOUTUBE ── */
+.yt-section { position: relative; z-index: 1; padding: 80px 24px; }
+.yt-inner { max-width: 1100px; margin: 0 auto; }
+.yt-card {
+  margin-top: 40px;
+  background: var(--bg2); border: 1px solid var(--bdr); border-radius: 14px;
+  padding: 32px; display: flex; align-items: center; gap: 32px;
+}
+.yt-logo {
+  width: 64px; height: 64px; background: #ff0000; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.yt-logo svg { width: 32px; height: 32px; fill: #fff; }
+.yt-info h3 { font-family: var(--fh); font-size: 22px; letter-spacing: 2px; color: #fff; margin-bottom: 6px; }
+.yt-info p { font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 16px; }
+.yt-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #ff0000; color: #fff; text-decoration: none;
+  font-family: var(--fc); font-size: 10px; letter-spacing: 2px; font-weight: 700;
+  padding: 10px 20px; border-radius: 8px; transition: all .2s;
+}
+.yt-btn:hover { opacity: .85; transform: translateY(-1px); }
+
+/* ── FOOTER ── */
+footer {
+  position: relative; z-index: 1;
+  background: var(--bg2); border-top: 1px solid var(--bdr);
+  padding: 48px 24px 32px;
+}
+.footer-inner {
+  max-width: 1100px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; margin-bottom: 40px;
+}
+.footer-brand .logo {
+  font-family: var(--fh); font-size: 24px; color: var(--gold);
+  letter-spacing: 3px; margin-bottom: 12px; display: block;
+}
+.footer-brand p { font-size: 12px; color: var(--muted); line-height: 1.7; max-width: 280px; }
+.footer-col h4 {
+  font-family: var(--fc); font-size: 9px; letter-spacing: 2px;
+  color: var(--muted); margin-bottom: 16px; text-transform: uppercase;
+}
+.footer-col a {
+  display: block; color: var(--muted); text-decoration: none;
+  font-size: 13px; margin-bottom: 10px; transition: color .2s;
+}
+.footer-col a:hover { color: var(--gold); }
+.footer-bottom {
+  max-width: 1100px; margin: 0 auto;
+  border-top: 1px solid var(--bdr); padding-top: 24px;
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+}
+.footer-bottom p { font-size: 10px; color: var(--muted); letter-spacing: .5px; }
+.footer-disc {
+  font-size: 9px; color: var(--muted); max-width: 1100px;
+  margin: 16px auto 0; line-height: 1.6; padding-top: 16px;
+  border-top: 1px solid var(--bdr);
+}
+
+/* ── VERIFIED STRIP ── */
+.verified-strip {
+  position: relative; z-index: 1;
+  background: linear-gradient(90deg, rgba(245,166,35,.07), rgba(245,166,35,.03));
+  border-top: 1px solid rgba(245,166,35,.15); border-bottom: 1px solid rgba(245,166,35,.15);
+  padding: 12px 24px; overflow: hidden;
+}
+.strip-track {
+  display: flex; gap: 48px; animation: marquee 22s linear infinite; width: max-content;
+}
+.strip-item {
+  font-family: var(--fc); font-size: 9px; letter-spacing: 2px; color: var(--gold);
+  white-space: nowrap; display: flex; align-items: center; gap: 12px;
+}
+.strip-item::after { content: '✦'; opacity: .4; }
+@keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
+
+/* ── TOAST ── */
+.toast {
+  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px);
+  background: var(--bg3); border: 1px solid var(--bdr2); border-radius: 8px;
+  padding: 10px 20px; font-family: var(--fc); font-size: 10px; letter-spacing: 1px;
+  color: var(--gold); z-index: 999; transition: transform .3s ease;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* ── RESPONSIVE ── */
+@media(max-width:768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .hero h1 { font-size: 52px; }
+  .stats-inner { grid-template-columns: repeat(2,1fr); }
+  .stat-item:nth-child(2) { border-right: none; }
+  .firms-grid { grid-template-columns: 1fr; }
+  .features-grid { grid-template-columns: 1fr; }
+  .journal-inner { grid-template-columns: 1fr; gap: 32px; }
+  .form-row { flex-direction: column; }
+  .yt-card { flex-direction: column; text-align: center; }
+  .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+}
+@media(max-width:480px) {
+  .hero h1 { font-size: 42px; }
+  .stats-inner { grid-template-columns: repeat(2,1fr); }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-orbs">
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="/" class="nav-logo">
+    <div class="nav-logo-icon">📈</div>
+    <div>
+      <div>TRADING MANIA</div>
+      <div style="font-family:var(--fm);font-size:7px;letter-spacing:2px;color:var(--muted);font-weight:500;margin-top:1px">BY MK MANAGEMENT SOLUTIONS LLC</div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/prop-firm-reviews.html">Reviews</a></li>
+    <li><a href="/news.html">News</a></li>
+    <li><a href="/brokers.html">Brokers</a></li>
+    <li><a href="/hot-deals.html" class="hot">🔥 Deals</a></li>
+    <li><a href="/software.html">Software</a></li>
+    <li><a href="/about.html">About</a></li>
+    <li><a href="/prop-firm-reviews.html" class="nav-cta">VIEW REVIEWS</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="ham">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/prop-firm-reviews.html">📊 Prop Firm Reviews</a>
+  <a href="/news.html">📰 News</a>
+  <a href="/brokers.html">🏦 Brokers</a>
+  <a href="/hot-deals.html">🔥 Hot Deals</a>
+  <a href="/software.html">💾 Software</a>
+  <a href="/about.html">👤 About</a>
+  <a href="/prop-firm-reviews.html">START HERE →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span class="dot"></span>
+    REAL FUNDED TRADER · $50,000+ IN PAYOUTS
+  </div>
+  <h1>PROP FIRM<br>REVIEWS<br><span>YOU CAN TRUST</span></h1>
+  <p class="hero-sub">
+    I've personally used and received payouts from multiple prop firms. No sponsored fluff — just honest comparisons of 55+ futures, forex and crypto firms.
+  </p>
+  <div class="hero-btns">
+    <a href="/prop-firm-reviews.html" class="btn-primary">COMPARE FIRMS →</a>
+    <a href="/trading-journal.html" class="btn-ghost">FREE JOURNAL</a>
+  </div>
+</section>
+
+<!-- SCROLLING STRIP -->
+<div class="verified-strip">
+  <div class="strip-track">
+    <span class="strip-item">$50,000+ IN PERSONAL PAYOUTS</span>
+    <span class="strip-item">55+ FIRMS REVIEWED</span>
+    <span class="strip-item">FUTURES · FOREX · CRYPTO</span>
+    <span class="strip-item">FREE AI TRADING JOURNAL</span>
+    <span class="strip-item">NO SPONSORED REVIEWS</span>
+    <span class="strip-item">UPDATED APRIL 2026</span>
+    <span class="strip-item">UPROFIT DISCORD MODERATOR</span>
+    <span class="strip-item">$50,000+ IN PERSONAL PAYOUTS</span>
+    <span class="strip-item">55+ FIRMS REVIEWED</span>
+    <span class="strip-item">FUTURES · FOREX · CRYPTO</span>
+    <span class="strip-item">FREE AI TRADING JOURNAL</span>
+    <span class="strip-item">NO SPONSORED REVIEWS</span>
+    <span class="strip-item">UPDATED APRIL 2026</span>
+    <span class="strip-item">UPROFIT DISCORD MODERATOR</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-val">$50K+</div>
+      <div class="stat-lbl">PERSONAL PAYOUTS</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">55+</div>
+      <div class="stat-lbl">FIRMS REVIEWED</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">4.9★</div>
+      <div class="stat-lbl">TOP RATED PICKS</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-val">2024</div>
+      <div class="stat-lbl">SINCE</div>
+    </div>
+  </div>
+</div>
+
+<!-- TOP PICKS -->
+<div class="section">
+  <div class="section-tag">PERSONALLY USED & VERIFIED</div>
+  <div class="section-title">TOP AFFILIATE PICKS</div>
+  <p class="section-sub">Firms I've personally traded with and received verified payouts from. Affiliate links help keep this site free.</p>
+
+  <div class="firms-grid">
+
+    <!-- Alpha Futures -->
+    <div class="firm-card">
+      <span class="firm-badge">⭐ TOP PICK</span>
+      <span class="firm-emoji">⚡</span>
+      <div class="firm-name">ALPHA FUTURES</div>
+      <div class="firm-country">🇬🇧 United Kingdom</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">90%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.9★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">✓</div><div class="firm-stat-lbl">PAID OUT</div></div>
+      </div>
+      <div class="firm-disc" onclick="copyCode('MOIN000790')">📋 CODE: MOIN000790 — 10% OFF</div>
+      <a href="https://app.alpha-futures.com/signup/Moin000790/" target="_blank" class="firm-cta">JOIN ALPHA FUTURES →</a>
+    </div>
+
+    <!-- Bulenox -->
+    <div class="firm-card">
+      <span class="firm-badge">VERIFIED</span>
+      <span class="firm-emoji">🐂</span>
+      <div class="firm-name">BULENOX</div>
+      <div class="firm-country">🇺🇸 United States</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">90%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.5★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">89%</div><div class="firm-stat-lbl">MAX OFF</div></div>
+      </div>
+      <div class="firm-disc" onclick="copyCode('UKPB8')">📋 CODE: UKPB8 — UP TO 89% OFF</div>
+      <a href="https://bulenox.com/member/aff/go/moinfrnd" target="_blank" class="firm-cta">JOIN BULENOX →</a>
+    </div>
+
+    <!-- FundedSeat -->
+    <div class="firm-card">
+      <span class="firm-badge">VERIFIED</span>
+      <span class="firm-emoji">🪑</span>
+      <div class="firm-name">FUNDEDSEAT</div>
+      <div class="firm-country">🇺🇸 United States</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">90%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.6★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">60%</div><div class="firm-stat-lbl">OFF NOW</div></div>
+      </div>
+      <div class="firm-disc">📋 60% OFF — NO CODE NEEDED</div>
+      <a href="https://fundedseat.link/mania" target="_blank" class="firm-cta">JOIN FUNDEDSEAT →</a>
+    </div>
+
+    <!-- MFF -->
+    <div class="firm-card">
+      <span class="firm-badge">VERIFIED</span>
+      <span class="firm-emoji">💰</span>
+      <div class="firm-name">MYFUNDEDFUTURES</div>
+      <div class="firm-country">🇺🇸 United States</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">90%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.6★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">✓</div><div class="firm-stat-lbl">PAID OUT</div></div>
+      </div>
+      <div class="firm-disc">DAILY PAYOUTS · CODE: STEADY</div>
+      <a href="https://myfundedfutures.com/" target="_blank" class="firm-cta" style="background:rgba(255,255,255,.06);color:var(--text)">VISIT MFF →</a>
+    </div>
+
+    <!-- UProfit -->
+    <div class="firm-card">
+      <span class="firm-badge">VERIFIED</span>
+      <span class="firm-emoji">📈</span>
+      <div class="firm-name">UPROFIT</div>
+      <div class="firm-country">🇺🇸 United States</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">80%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.4★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">✓</div><div class="firm-stat-lbl">PAID OUT</div></div>
+      </div>
+      <div class="firm-disc">24-HR PAYOUTS · ZERODAY PLAN</div>
+      <a href="https://uprofit.io/" target="_blank" class="firm-cta" style="background:rgba(255,255,255,.06);color:var(--text)">VISIT UPROFIT →</a>
+    </div>
+
+    <!-- Topstep -->
+    <div class="firm-card">
+      <span class="firm-badge">VERIFIED</span>
+      <span class="firm-emoji">🏔️</span>
+      <div class="firm-name">TOPSTEP</div>
+      <div class="firm-country">🇺🇸 United States</div>
+      <div class="firm-stats">
+        <div class="firm-stat"><div class="firm-stat-val">90%</div><div class="firm-stat-lbl">SPLIT</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">4.5★</div><div class="firm-stat-lbl">RATING</div></div>
+        <div class="firm-stat"><div class="firm-stat-val">2010</div><div class="firm-stat-lbl">SINCE</div></div>
+      </div>
+      <div class="firm-disc">OG FIRM · SINCE 2010</div>
+      <a href="https://topstep.com/" target="_blank" class="firm-cta" style="background:rgba(255,255,255,.06);color:var(--text)">VISIT TOPSTEP →</a>
+    </div>
+
+  </div>
+
+  <div style="text-align:center;margin-top:28px">
+    <a href="/prop-firm-reviews.html" style="font-family:var(--fc);font-size:10px;letter-spacing:2px;color:var(--muted);text-decoration:none;border:1px solid var(--bdr);padding:10px 24px;border-radius:8px;transition:all .2s;display:inline-block" onmouseover="this.style.borderColor='rgba(245,166,35,.3)';this.style.color='#f5a623'" onmouseout="this.style.borderColor='rgba(255,255,255,0.07)';this.style.color='#5a6478'">VIEW ALL 55+ FIRMS →</a>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<div style="background:var(--bg2);border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr);padding:80px 24px;position:relative;z-index:1">
+  <div style="max-width:1100px;margin:0 auto">
+    <div class="section-tag">WHAT WE OFFER</div>
+    <div class="section-title">EVERYTHING<br>YOU NEED</div>
+    <div class="features-grid">
+      <a href="/prop-firm-reviews.html" class="feat-card">
+        <div class="feat-icon">📊</div>
+        <div class="feat-title">PROP FIRM REVIEWS</div>
+        <p class="feat-desc">Compare 55+ futures, forex and crypto prop firms. Filter by payout method, platform, consistency rules and more.</p>
+        <div class="feat-link">VIEW ALL FIRMS</div>
+      </a>
+      <a href="/trading-journal.html" class="feat-card">
+        <div class="feat-icon">📓</div>
+        <div class="feat-title">FREE AI JOURNAL</div>
+        <p class="feat-desc">AI-powered trading journal with live charts, consistency tracker, P&L analysis and ORB strategy tools. 100% free.</p>
+        <div class="feat-link">GET FREE JOURNAL</div>
+      </a>
+      <a href="/prop-firm-assistant.html" class="feat-card">
+        <div class="feat-icon">🤖</div>
+        <div class="feat-title">ASK MANIA AI</div>
+        <p class="feat-desc">Ask any question about prop firm rules, payouts, drawdown, consistency — get instant AI-powered answers.</p>
+        <div class="feat-link">TRY ASK MANIA</div>
+      </a>
+      <a href="/hot-deals.html" class="feat-card">
+        <div class="feat-icon">🔥</div>
+        <div class="feat-title">HOT DEALS</div>
+        <p class="feat-desc">Latest discount codes and limited-time offers across top prop firms. Updated regularly so you never miss a deal.</p>
+        <div class="feat-link">SEE HOT DEALS</div>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- FREE JOURNAL CTA -->
+<div class="journal-section">
+  <div class="journal-inner">
+    <div>
+      <div class="section-tag">100% FREE · NO CREDIT CARD</div>
+      <div class="section-title">FREE AI<br>TRADING<br>JOURNAL</div>
+      <p class="section-sub" style="margin-top:12px">Built for futures traders. Tracks your P&L, consistency rules, live NQ/GC charts, and gives AI insights on your trading.</p>
+      <ul class="journal-features" style="margin-top:24px">
+        <li>Live NQ, GC, MGC charts built-in</li>
+        <li>AI trade analysis & insights</li>
+        <li>Consistency Rule Tracker (15–50%)</li>
+        <li>ORB strategy tools</li>
+        <li>Full trade history & P&L dashboard</li>
+      </ul>
+    </div>
+    <div class="journal-form">
+      <h3>GET FREE JOURNAL</h3>
+      <p>Enter your email and get instant access to the AI-powered trading journal.</p>
+      <form onsubmit="submitJournal(event)">
+        <div class="form-row">
+          <input type="email" class="form-input" placeholder="your@email.com" id="journalEmail" required>
+          <button type="submit" class="form-btn">GET IT →</button>
+        </div>
+        <p class="form-note">No spam. Unsubscribe anytime. Free forever.</p>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- YOUTUBE -->
+<div class="yt-section">
+  <div class="yt-inner">
+    <div class="section-tag">TRADING EDUCATION</div>
+    <div class="section-title">WATCH &<br>LEARN</div>
+    <div class="yt-card">
+      <div class="yt-logo">
+        <svg viewBox="0 0 24 24"><path d="M23.5 6.2s-.3-1.8-1.1-2.6c-1-.8-2.2-.8-2.7-.9C16.8 2.5 12 2.5 12 2.5s-4.8 0-7.7.2c-.5.1-1.7.1-2.7.9C.8 4.4.5 6.2.5 6.2S.2 8.3.2 10.3v1.9c0 2 .3 4 .3 4s.3 1.8 1.1 2.6c1 .8 2.4.8 3 .9C6.7 19.8 12 20 12 20s4.8 0 7.7-.3c.5-.1 1.7-.1 2.7-.9.8-.8 1.1-2.6 1.1-2.6s.3-2.1.3-4.1v-1.9c0-2-.3-4.1-.3-4.1zM9.7 14.5V9l6.6 2.8-6.6 2.7z"/></svg>
+      </div>
+      <div class="yt-info">
+        <h3>@TRADINGMANIAMK</h3>
+        <p>Prop firm reviews, ORB strategy breakdowns, futures trading tips and funded trader journey. Real trades, real results. Subscribe for weekly updates.</p>
+        <a href="https://youtube.com/@tradingmaniamk" target="_blank" class="yt-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#fff"><path d="M23.5 6.2s-.3-1.8-1.1-2.6c-1-.8-2.2-.8-2.7-.9C16.8 2.5 12 2.5 12 2.5s-4.8 0-7.7.2c-.5.1-1.7.1-2.7.9C.8 4.4.5 6.2.5 6.2S.2 8.3.2 10.3v1.9c0 2 .3 4 .3 4s.3 1.8 1.1 2.6c1 .8 2.4.8 3 .9C6.7 19.8 12 20 12 20s4.8 0 7.7-.3c.5-.1 1.7-.1 2.7-.9.8-.8 1.1-2.6 1.1-2.6s.3-2.1.3-4.1v-1.9c0-2-.3-4.1-.3-4.1zM9.7 14.5V9l6.6 2.8-6.6 2.7z"/></svg>
+          SUBSCRIBE NOW
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo">TRADING MANIA</span>
+      <div style="font-family:var(--fc);font-size:8px;letter-spacing:2px;color:var(--muted);margin-bottom:12px">BY MK MANAGEMENT SOLUTIONS LLC</div>
+      <p>Honest prop firm reviews and trading education by a real funded trader. $50,000+ in personal payouts received. Not financial advice.</p>
+    </div>
+    <div class="footer-col">
+      <h4>REVIEWS</h4>
+      <a href="/prop-firm-reviews.html">All Prop Firms</a>
+      <a href="/prop-firm-reviews.html#futures">Futures Firms</a>
+      <a href="/prop-firm-reviews.html#forex">Forex Firms</a>
+      <a href="/hot-deals.html">Hot Deals</a>
+    </div>
+    <div class="footer-col">
+      <h4>TOOLS</h4>
+      <a href="/trading-journal.html">Free AI Journal</a>
+      <a href="/prop-firm-assistant.html">Ask Mania AI</a>
+      <a href="https://youtube.com/@tradingmaniamk" target="_blank">YouTube</a>
+      <a href="mailto:support@tradingmaniaprop.com">Contact</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 MK Management Solution LLC · All Rights Reserved</p>
+    <p style="color:var(--muted)">Not financial advice · Do your own research</p>
+  </div>
+  <div class="footer-disc">
+    Affiliate Disclosure: Some links on this page are affiliate links. If you sign up through our links, we may earn a commission at no extra cost to you. This helps keep this resource free. All reviews reflect honest, independent opinions based on personal experience. Trading futures involves substantial risk of loss. Past payouts do not guarantee future results.
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">✓ Code copied!</div>
+
+<script>
+function toggleMenu() {
+  const m = document.getElementById('mobileMenu');
+  m.classList.toggle('open');
+}
+
+function copyCode(code) {
+  navigator.clipboard.writeText(code).catch(()=>{});
+  const t = document.getElementById('toast');
+  t.textContent = '✓ Code "' + code + '" copied!';
+  t.classList.add('show');
+  setTimeout(()=> t.classList.remove('show'), 2500);
+}
+
+function submitJournal(e) {
+  e.preventDefault();
+  const email = document.getElementById('journalEmail').value;
+  // Redirect to journal page with email param
+  window.location.href = '/trading-journal.html?email=' + encodeURIComponent(email);
+}
+
+// Close mobile menu on link click
+document.querySelectorAll('.mobile-menu a').forEach(a => {
+  a.addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.remove('open');
+  });
+});
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      e.target.style.opacity = '1';
+      e.target.style.transform = 'translateY(0)';
+    }
+  });
+}, {threshold: 0.1});
+
+document.querySelectorAll('.firm-card, .feat-card, .stat-item').forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'opacity .5s ease, transform .5s ease';
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
